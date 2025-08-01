@@ -1,0 +1,14 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+izayesflipshop.com	TRUE	/	FALSE	1999999999	_tracking_consent	3.AMPS_USTX_f_t_uKdqirqYQu292Zz5Fmem*A
+izayesflipshop.com	TRUE	/	FALSE	1999999999	_landing_page	%2F
+izayesflipshop.com	TRUE	/	FALSE	1999999999	_shopify_essential	:AZhkLwKtAAEACaN5KLHQsdSsaNTyprMeSDkQNM8u8hJZ2dMFXAe46FH-jHo3tjAv2bMtT3-Kkwj0mC6RulnxJS5fpmg_5M1TFTikxCyQMz_L3J-9gvmsmwyDTqfqzJLT0vzvBKTqG0vQs5SNty8ESOd9w-tRogtPXQ2emoLCBL2ZmAjaj_lQpDqGiAsfc6-gxu3PieZcthXMH--dfSI2n3VfShv7CufRGIyA-0wwSPUnMcv-r7TwocytjZ_nTk_gfffJgbzL0nmLiFiMOqJ2i3FadQyWlk5lvlorkrBHF9Q8u96U1cv2ZQKWYdShs7tORT2B1Vo:
+izayesflipshop.com	TRUE	/	FALSE	1999999999	Priority	High
+izayesflipshop.com	TRUE	/	FALSE	1999999999	cart	hWN1HnLz07zFUFzjoZW5Nvmb%3Fkey%3D55c712a179369b7c6ba72e6027488f6e
+izayesflipshop.com	TRUE	/	FALSE	1999999999	localization	US
+izayesflipshop.com	TRUE	/	FALSE	1999999999	keep_alive	737e8a04-6b83-4d7e-b75a-fbc6fc023dda
+izayesflipshop.com	TRUE	/	FALSE	1999999999	cart_currency	USD
+izayesflipshop.com	TRUE	/	FALSE	1999999999	_shopify_y	dd18d799-288e-451b-9616-9ff6627ddf7a
+izayesflipshop.com	TRUE	/	FALSE	1999999999	_shopify_s	ab513b53-18d2-4815-a9cf-1e0e9c202203
+izayesflipshop.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+
